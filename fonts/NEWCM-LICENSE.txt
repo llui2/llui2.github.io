@@ -1,0 +1,4 @@
+New Computer Modern (NewCM10-*, NewCMMath-Book), by Antonis Tsolomitis,
+copied from TeX Live (texmf-dist/fonts/opentype/public/newcomputermodern).
+Distributed under the GUST Font License (an LPPL instance), which allows
+redistribution and embedding: https://www.gust.org.pl/projects/e-foundry/licenses
